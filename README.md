@@ -184,7 +184,3 @@ Hyperbox is free software under the GNU General Public License v3.0 or later.
 The interface uses Geist and Geist Mono, and the logo uses Space Grotesk, all under the SIL Open Font License 1.1. Company logos are provided by Logo.dev.
 
 <br>
-
-<p align="center">
-  <img src="crates/desktop/data/icons/hicolor/64x64/apps/email.hyperbox.Hyperbox.png" width="32" height="32" alt="">
-</p>
