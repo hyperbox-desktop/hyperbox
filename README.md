@@ -24,11 +24,9 @@
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Hyperbox-&lt;version&gt;-windows-x86_64-Setup.exe](../../releases) | Run installer → launch Hyperbox |
-| **Windows ARM64** (beta) | [Hyperbox-&lt;version&gt;-windows-arm64-Setup.exe](../../releases) | Run installer → launch Hyperbox |
+| **Windows x64** | [Hyperbox-windows-x86_64.7z](../../releases) | Run installer → launch Hyperbox |
 | **Linux x64** | [Hyperbox-Linux-x64.run](../../releases) | `chmod +x` → run installer |
-| **macOS Apple Silicon** | [Hyperbox-&lt;version&gt;-macos-arm64.dmg](../../releases) | Open DMG → drag to Applications |
-| **macOS Intel** | [Hyperbox-&lt;version&gt;-macos-x86_64.dmg](../../releases) | Open DMG → drag to Applications |
+| **macOS Apple Silicon** | [Hyperbox-macos-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
 - Pick the file for your machine: `macos-arm64` for Apple silicon (M1 and later), `macos-x86_64` for an Intel Mac; `windows-arm64` for an ARM PC, such as a Snapdragon laptop (beta, not yet tested on an ARM device).
 - macOS: at the first open, macOS cannot verify Hyperbox (it is signed, not notarized). Click **Done**, then **System Settings › Privacy & Security › Open Anyway**. This happens once.
